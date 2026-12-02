@@ -1,0 +1,57 @@
+.list-items,
+.list-item__items {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.list-item {
+    font-size: 16px;
+}
+
+.list-item__items {
+    padding-inline-start: 1.5em;
+}
+
+.list-item__inner {
+    display: flex;
+    align-items: center;
+    gap: 0.35em;
+    min-height: 2.2em;
+    padding: 0 0.25em 0 1.6em;
+}
+
+button.list-item__inner {
+    padding-inline-start: 0.25em;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    text-align: start;
+    cursor: pointer;
+
+    &:focus-visible {
+        outline: 2px solid #52627a;
+        outline-offset: 1px;
+    }
+
+    &[aria-expanded="false"] .list-item__arrow {
+        transform: rotate(-90deg);
+    }
+}
+
+.list-item__arrow,
+.list-item__folder {
+    flex: none;
+    height: auto;
+}
+
+.list-item__arrow {
+    width: 1em;
+    opacity: 0.25;
+}
+
+.list-item__folder {
+    width: 1.5em;
+    filter: brightness(0) saturate(100%) invert(14%) sepia(94%) saturate(4390%) hue-rotate(338deg);
+}
